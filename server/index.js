@@ -18,7 +18,11 @@ app.use(express.json());
 app.use('/api', api);
 app.use(express.static(path.join(here, '..', 'public')));
 
-const port = Number(process.env.PORT) || 3000;
-app.listen(port, () => {
-  console.log(`Purchasing AI prototype running at http://localhost:${port}`);
-});
+export default app;
+
+if (!process.env.VERCEL) {
+  const port = Number(process.env.PORT) || 3000;
+  app.listen(port, () => {
+    console.log(`Purchasing AI prototype running at http://localhost:${port}`);
+  });
+}
