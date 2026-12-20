@@ -1,0 +1,28 @@
+{
+  "asOf": "2026-12-20",
+  "plant": "Plant A",
+  "currency": "IDR",
+  "fxUsdIdr": 16300,
+  "importDutyClearanceRate": 0.06,
+  "marketReference": { "pricePerKg": 97500, "source": "Agreed price index (sample)", "date": "2026-12-15" },
+  "lastPricePerKg": 99000,
+  "pilotMaterialId": "RED-01",
+  "materials": [
+    { "id": "RED-01", "name": "Reactive Dye Red", "unit": "kg", "pack": "25 kg drums", "onHand": 1850, "openPO": 0, "dailyUse": 140, "leadDays": 18, "bufferDays": 5, "targetDays": 28, "minLotKg": 500 },
+    { "id": "BLU-02", "name": "Acid Dye Blue", "unit": "kg", "pack": "25 kg drums", "onHand": 2170, "openPO": 0, "dailyUse": 70, "leadDays": 18, "bufferDays": 5, "targetDays": 28, "minLotKg": 500 },
+    { "id": "LAT-03", "name": "Latex binder", "unit": "kg", "pack": "200 kg drums", "onHand": 18600, "openPO": 0, "dailyUse": 300, "leadDays": 14, "bufferDays": 5, "targetDays": 28, "minLotKg": 400 }
+  ],
+  "suppliers": [
+    { "id": "A", "name": "PT Warna Nusantara", "meta": "Jakarta, local distributor", "onTimePct": 94 },
+    { "id": "B", "name": "Chemtex Asia Pte", "meta": "Singapore, import", "onTimePct": 91 },
+    { "id": "C", "name": "PT Sinar Kimia Utama", "meta": "Surabaya, local distributor", "onTimePct": 96 },
+    { "id": "D", "name": "Colorline Dyestuff Co.", "meta": "Ningbo, China, import", "onTimePct": 88 }
+  ],
+  "rawReplies": [
+    { "id": "A", "supplierId": "A", "channel": "Email, PDF", "currency": "IDR", "pricePerKg": 101500, "freightPerKg": 0, "incoterms": "DAP plant", "leadDays": 5, "payment": "30 days credit", "validityDays": 14, "confidence": 0.98, "imported": false },
+    { "id": "B", "supplierId": "B", "channel": "Email, PDF", "currency": "USD", "pricePerKg": 5.7, "freightPerKg": 0, "incoterms": "CIF Surabaya", "leadDays": 21, "payment": "LC at sight", "validityDays": 10, "confidence": 0.97, "imported": true },
+    { "id": "C", "supplierId": "C", "channel": "Phone, logged by buyer", "currency": "IDR", "pricePerKg": 97500, "freightPerKg": 1800, "incoterms": "FCA warehouse", "leadDays": 7, "payment": "45 days credit", "validityDays": 7, "confidence": 1.0, "imported": false },
+    { "id": "D", "supplierId": "D", "channel": "WhatsApp screenshot", "currency": "USD", "pricePerKg": 5.2, "freightPerKg": 0.35, "incoterms": "FOB Ningbo", "leadDays": 32, "payment": "Documents via bank", "validityDays": 7, "confidence": 0.91, "imported": true, "lowConfidenceField": "validityDays" }
+  ],
+  "scoringWeights": { "landedCost": 0.5, "leadTime": 0.25, "reliability": 0.25 }
+}
