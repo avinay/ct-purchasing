@@ -67,7 +67,8 @@ Code does the numbers (stock cover, landed cost, scoring). Language is the only 
 | `GET /api/alerts` | Stock cover and status per material |
 | `GET /api/suppliers` | Suppliers for the material group |
 | `POST /api/rfq/draft` | Draft the RFQ email (`{ "lang": "en" or "id" }`) |
-| `POST /api/rfq/send` | Approve and send (`{ "body", "supplierIds" }`) |
+| `POST /api/rfq/send` | Approve and send (`{ "body", "supplierIds", "lang" }`) |
+| `GET /api/enquiries` | Enquiries sent: reference, sent time, suppliers and reply status |
 | `GET /api/quotes` | Quotes with landed cost and review flags |
 | `POST /api/quotes/:id/confirm` | Buyer confirms a flagged field |
 | `GET /api/recommendation` | Order suggestion and projected minimum stock |
