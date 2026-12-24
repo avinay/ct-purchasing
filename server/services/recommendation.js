@@ -39,6 +39,7 @@ export function recommend({ cover, quotes, totalQtyKg, minLotKg, market, lastPri
   const orders = plan.orders.map((o) => ({
     supplierId: o.quote.supplierId,
     supplierName: o.quote.supplierName,
+    supplierMeta: o.quote.supplierMeta,
     role: o.role || 'main',
     qtyKg: o.qtyKg,
     landedPerKg: o.quote.landedPerKg,

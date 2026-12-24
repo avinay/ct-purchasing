@@ -10,7 +10,8 @@ export const state = {
   audit: [],
   rfq: null,
   confirmed: new Set(),
-  decision: null
+  decision: null,
+  recLogged: false
 };
 
 export function resetState() {
@@ -18,6 +19,7 @@ export function resetState() {
   state.rfq = null;
   state.confirmed = new Set();
   state.decision = null;
+  state.recLogged = false;
 }
 
 export function log(actor, text) {
